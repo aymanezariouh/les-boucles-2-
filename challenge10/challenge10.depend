@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1757170041 source:c:\users\lenovo\desktop\les boucles 2\challenge10\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
